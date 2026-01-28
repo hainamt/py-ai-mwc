@@ -1,0 +1,9 @@
+/.DS_Store
+/.venv
+/__pycache__
+/count_model_parameters.py
+/create_visualizations.py
+/data
+/legacy
+/model_pt
+/results
